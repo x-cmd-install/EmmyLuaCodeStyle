@@ -47,12 +47,12 @@ Total: **443,851** lines of code across **1252** files in the top 5 languages.
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-27 | 0 | 0 | 0 | 0 | 0 | 0 |
-| last60d | 2026-10-28 | 0 | 0 | 0 | 0 | 0 | 0 |
-| 90d | 2026-09-28 | 0 | 0 | 1 | 0 | 0 | 0 |
-| last180d | 2026-06-30 | 0 | 1 | 2 | 0 | 1 | 1 |
-| 360d | 2026-01-01 | 0 | 3 | 2 | 1 | 7 | 3 |
-| last720d | 2025-01-06 | 2 | 9 | 4 | 6 | 16 | 26 |
+| 30d | 2026-11-28 | 0 | 0 | 0 | 0 | 0 | 0 |
+| last60d | 2026-10-29 | 0 | 0 | 0 | 0 | 0 | 0 |
+| 90d | 2026-09-29 | 0 | 0 | 1 | 0 | 0 | 0 |
+| last180d | 2026-07-01 | 0 | 1 | 2 | 0 | 1 | 1 |
+| 360d | 2026-01-02 | 0 | 3 | 2 | 1 | 7 | 3 |
+| last720d | 2025-01-07 | 2 | 9 | 4 | 6 | 16 | 26 |
 
 ## Release assets
 
@@ -76,4 +76,4 @@ Install metadata for EmmyLuaCodeStyle lives in the [x-cmd/install](https://githu
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261227.yml` · 2026-12-27T05:36:49Z._
+_Snapshot: `data/card/261228.yml` · 2026-12-28T06:14:36Z._
